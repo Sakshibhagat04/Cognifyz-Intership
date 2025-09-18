@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Simple Calculator</title>
+  <script>
+    function addNumbers() {
+      // Get the input values
+      const num1 = parseFloat(document.getElementById("number1").value);
+      const num2 = parseFloat(document.getElementById("number2").value);
+
+      // Calculate the sum
+      const sum = num1 + num2;
+
+      // Display the result
+      document.getElementById("result").innerText = "Result: " + sum;
+    }
+  </script>
+</head>
+<body>
+
+  <h2>Simple Calculator</h2>
+
+  <input type="number" id="number1" placeholder="Enter first number"><br><br>
+  <input type="number" id="number2" placeholder="Enter second number"><br><br>
+  <button onclick="addNumbers()">Add</button>
+
+  <p id="result">Result: </p>
+
+</body>
+</html>

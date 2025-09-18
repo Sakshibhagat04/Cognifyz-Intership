@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Button Color Change</title>
+    <script>
+      // Wait until the page loads
+      window.onload = function () {
+        // Create button element
+        const button = document.createElement("button");
+        button.innerHTML = "Click Me";
+
+        // Style the button with JavaScript
+        button.style.padding = "10px 20px";
+        button.style.fontSize = "16px";
+        button.style.backgroundColor = "pink";
+        button.style.color = "black";
+        button.style.border = "none";
+        button.style.borderRadius = "5px";
+        button.style.cursor = "pointer";
+
+        // Add click event to change color
+        button.addEventListener("click", function () {
+          const randomColor = "#" + Math.floor(Math.random() * 16777215).toString(16);
+          button.style.backgroundColor = randomColor;
+        });
+
+        // Add button to the page
+        document.body.appendChild(button);
+      };
+    </script>
+  </head>
+  <body>
+  </body>
+</html>
